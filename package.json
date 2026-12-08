@@ -1,0 +1,68 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "tinyfish",
+  "title": "TinyFish Web Agent",
+  "description": "Give Raycast live web-agent superpowers. Run autonomous browser tasks, search & read JS-heavy pages, and inspect your TinyFish wallet from Cmd+Space.",
+  "icon": "command-icon.png",
+  "author": "WilliamxJiang",
+  "categories": [
+    "Developer Tools",
+    "Productivity",
+    "Web"
+  ],
+  "license": "MIT",
+  "preferences": [
+    {
+      "name": "apiKey",
+      "title": "TinyFish API Key",
+      "description": "Your TinyFish API key from https://agent.tinyfish.ai/api-keys (also falls back to ~/.tinyfish/config.json if left blank).",
+      "type": "password",
+      "required": false
+    }
+  ],
+  "commands": [
+    {
+      "name": "run-web-agent",
+      "title": "Run Web Agent",
+      "description": "Launch a live TinyFish browser agent on any URL with a plain-English goal",
+      "mode": "view"
+    },
+    {
+      "name": "search-and-read",
+      "title": "Search & Read Live Web",
+      "description": "Search the live web with TinySearch and read clean Markdown with TinyFetch",
+      "mode": "view"
+    },
+    {
+      "name": "run-history",
+      "title": "Agent Run History",
+      "description": "View, copy, and re-run your recent TinyFish web-agent runs",
+      "mode": "view"
+    },
+    {
+      "name": "wallet-status",
+      "title": "TinyFish Wallet & Rates",
+      "description": "Check your live TinyFish wallet balance and API meter rates",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.104.5",
+    "@raycast/utils": "^2.2.3",
+    "@tiny-fish/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.2.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "^5.8.0"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint"
+  }
+}
